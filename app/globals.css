@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Hide scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Glass effect */
+.glassmorphism {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+/* Custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #dddddd;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #5c5c7b;
+  border-radius: 50px;
+}
+
+/* =========================
+   ✅ FIX: USE @layer NOT @utility
+========================= */
+
+@layer components {
+  .input-class {
+    @apply text-[16px] rounded-lg border border-gray-300 text-gray-900 placeholder:text-gray-500;
+  }
+
+  .flex-center {
+    @apply flex items-center justify-center;
+  }
+
+  .header-2 {
+    @apply text-[18px] font-semibold text-gray-900;
+  }
+
+  .text-14 {
+    @apply text-[14px] leading-[20px];
+  }
+
+  .text-16 {
+    @apply text-[16px] leading-[24px];
+  }
+
+  .text-24 {
+    @apply text-[24px] leading-[30px];
+  }
+
+  .home {
+    @apply flex w-full flex-row overflow-y-auto;
+  }
+
+  .home-content {
+    @apply flex flex-1 flex-col gap-8 px-5 py-7;
+  }
+
+  .total-balance {
+    @apply flex w-full items-center gap-4 rounded-xl border border-gray-200 p-4;
+  }
+
+  .view-all-btn {
+    @apply text-[14px] rounded-lg border border-gray-300 px-4 py-2 font-semibold text-gray-700;
+  }
+
+  .bank-card {
+    @apply flex h-[190px] w-full max-w-[320px] rounded-[20px];
+  }
+
+  .form-btn {
+    @apply text-[16px] rounded-lg bg-blue-600 text-white font-semibold;
+  }
+}
